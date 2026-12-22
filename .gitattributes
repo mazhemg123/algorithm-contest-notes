@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.md   text
+*.cpp  text
+*.h    text
+*.html text
+*.docx binary
+*.pdf  binary
